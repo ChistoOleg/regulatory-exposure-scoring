@@ -1,0 +1,16 @@
+id,name,domain,country,sector,employees,revenue_eur,num_sites,has_net_zero_target,sbti_committed,published_esg_report,eu_ets_installation,cbam_exposed,num_sustainability_roles,recent_sustainability_hire,is_existing_customer,is_competitor_customer,contact_roles
+1,Nordstahl Manufacturing GmbH,nordstahl.de,Germany,Steel & Metal Manufacturing,8200,2100000000,14,true,true,true,true,true,4,true,false,false,Head of Sustainability;Facilities Director
+2,Brigewell Foods Ltd,brigewell.co.uk,United Kingdom,Food & Beverage Manufacturing,3400,800000000,9,true,false,true,false,false,2,false,false,false,Sustainability Manager;Operations Director
+3,Iberica Cemento SA,ibericacemento.es,Spain,Cement & Building Materials,5600,1200000000,7,false,false,false,true,true,1,false,false,false,Head of Operations
+4,Petit Atelier SARL,petitatelier.fr,France,Design Studio,35,4000000,1,false,false,false,false,false,0,false,false,false,Founder
+5,GreenLeaf Analytics Inc,greenleaf.io,United States,Software,120,20000000,2,true,false,false,false,false,1,false,false,false,VP Marketing
+6,Continental Polymers NV,contipolymers.be,Belgium,Chemicals Manufacturing,6000,1500000000,11,true,true,true,true,true,3,true,true,false,Head of Sustainability;Plant Director
+7,Hellenic Glassworks SA,hellenicglass.gr,Greece,Glass Manufacturing,1500,300000000,3,false,false,false,false,false,0,false,false,false,Plant Manager;Head of Operations
+8,Kleinmetall Werk GmbH,kleinmetall.de,Germany,Metal Fabrication,220,40000000,2,false,false,false,false,false,0,false,false,false,Operations Lead
+9,Osaka Heavy Industries,osaka-heavy.jp,Japan,Heavy Machinery Manufacturing,9000,3000000000,18,true,true,true,false,false,3,true,false,false,Chief Sustainability Officer
+10,Banque Lumiere,banquelumiere.fr,France,Banking & Financial Services,14000,8000000000,40,true,true,true,false,false,5,true,false,false,Head of ESG
+11,Stahlwerk Ostsee GmbH,stahlwerk-ostsee.de,Germany,Steel Manufacturing,4000,900000000,6,true,false,true,true,true,1,false,false,false,Marketing Manager;Sales Director
+12,Veld Industrie BV,veld-industrie.nl,Netherlands,Industrial Manufacturing,5200,1100000000,8,true,true,false,true,true,2,true,false,false,Head of Sustainability
+13,Aurora Cement Ltd,auroracement.co.uk,United Kingdom,Cement Manufacturing,2600,520000000,5,false,false,true,true,true,1,false,false,true,Operations Director
+14,Helio Foods Holding,heliofoods.pt,,,,,,,,,,,,,,,Head of Sustainability
+15,Nordstahl Manufacturing GmbH,nordstahl.de,Germany,Steel & Metal Manufacturing,8200,2100000000,14,true,true,true,true,true,4,true,false,false,Head of Sustainability

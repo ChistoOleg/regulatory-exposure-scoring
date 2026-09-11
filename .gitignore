@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# runtime artefacts the pipeline writes
+audit.log.jsonl
+results.json
+results.csv
+scenario_output/
+
+# raw source data: too large to commit, rebuild the index instead
+ETS_Database*.xlsx
+companies-excel.xlsx
+*_export.csv
+
+# credentials, never
+.env
+*.pem
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store

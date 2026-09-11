@@ -1,0 +1,15 @@
+# GTM module runtime dependencies: NONE.
+#
+# The module is Python 3.10+ standard library only. Nothing to pin, nothing to
+# audit, no native builds, no ML stack. That is deliberate: it makes the module
+# safe to import inside the HUB backend without touching its dependency tree.
+#
+# Development only, not required to run or to integrate:
+#   pytest>=7.0     the suites also run under plain python via run_tests.py
+#   openpyxl>=3.1   used only to BUILD test fixtures, never at runtime
+#
+# Deliberately not used:
+#   requests    urllib covers the four outbound API calls we make
+#   fastapi     the HUB owns routing, this module ships no server
+#   pandas      csv plus a small stdlib xlsx reader is enough at this data size
+#   psycopg2    the module never opens a connection, the HUB injects one

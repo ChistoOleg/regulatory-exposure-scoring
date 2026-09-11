@@ -1,0 +1,9 @@
+id,name,domain,country,sector,employees,revenue_eur,num_sites,contact_roles
+1,Nordstahl Manufacturing GmbH,nordstahl.de,Germany,Steel Manufacturing,8200,2100000000,14,Head of Sustainability;Facilities Director
+2,Brigewell Foods Ltd,brigewell.co.uk,United Kingdom,Food & Beverage Manufacturing,3400,800000000,9,Sustainability Manager;Operations Director
+3,Iberica Cemento SA,ibericacemento.es,Spain,Cement Manufacturing,5600,1200000000,7,Head of Operations
+4,Veld Industrie BV,veld-industrie.nl,Netherlands,Industrial Manufacturing,5200,1100000000,8,Head of Sustainability
+5,Aurora Chemicals Ltd,aurorachem.co.uk,United Kingdom,Chemicals Manufacturing,2600,520000000,5,Energy Manager
+6,Hellenic Glassworks SA,hellenicglass.gr,Greece,Glass Manufacturing,1500,300000000,3,Plant Manager
+7,Petit Atelier SARL,petitatelier.fr,France,Design Studio,35,4000000,1,Founder
+8,GreenLeaf Analytics Inc,greenleaf.io,United States,Software,120,20000000,2,VP Marketing
