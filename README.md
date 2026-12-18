@@ -1,13 +1,27 @@
 # Regulatory exposure scoring engine
 
-A scoring model that ranks European companies by their exposure to carbon
-regulation, built from public regulatory and climate datasets. Every score it
-produces carries the arithmetic that generated it.
+Two European companies with similar emissions can face very different carbon
+costs. Under the EU Emissions Trading System a company pays only for the
+emissions not covered by the allowances it receives for free, and free
+allocation differs sharply by sector. Power generators in most member states
+have bought all their allowances at auction since 2013, while sectors judged at
+risk of carbon leakage, such as steel, still receive most or all of theirs for
+free. That shield is now being withdrawn. The Carbon Border Adjustment Mechanism
+(CBAM) entered its definitive period in 2026, and free allocation for the goods
+it covers (cement, iron and steel, aluminium, fertilisers, electricity and
+hydrogen) is phased out between 2026 and 2034.
+
+This project turns that structure into a measurable signal. From the EEA's EU
+ETS registry data (84,056 rows) it derives, by sector and country, the share of
+verified emissions not covered by free allocation: 0.87 for German power and
+0.00 for German metals. It combines that with CBAM coverage and climate
+commitments and disclosures (SBTi, CDP) to rank companies by their exposure to
+carbon regulation. Every score carries the arithmetic that generated it.
 
 Written in Python with no runtime dependencies. 92 automated tests.
 
 ```bash
-git clone https://github.com/<your-username>/regulatory-exposure-scoring.git
+git clone https://github.com/ChistoOleg/regulatory-exposure-scoring.git
 cd regulatory-exposure-scoring
 python3 demo.py          # full walkthrough, no API keys, no network calls
 python3 run_tests.py     # 92 tests across 8 suites

@@ -1,6 +1,5 @@
 -- GTM module tables
 --
--- Number to be assigned at integration; rename the file accordingly.
 -- PostgreSQL syntax. Nothing here is created at runtime by the module.
 --
 -- The module keeps one piece of durable state: an append-only log of every
