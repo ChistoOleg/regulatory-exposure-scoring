@@ -115,6 +115,8 @@ def test_breakdown_names_the_unreachable_ceiling():
     b = next(r["score_breakdown"] for r in out["results"] if r["priority_score"] > 0)
     assert b["max_possible"] == 100.0
     assert b["max_reachable_today"] < b["max_possible"]
+    # The README quotes this ceiling; company-level eu_ets has no source today.
+    assert b["max_reachable_today"] == 54.0
 
 
 def test_qualify_records_reads_no_files():

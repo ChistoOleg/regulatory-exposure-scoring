@@ -209,10 +209,11 @@ def score_signals(c: Company, cfg: ICPConfig) -> tuple[float, list[str], list[st
         "formula": ("sum of points awarded per signal, each capped at its weight; "
                     "weights are set in ICPConfig.signal_weights and total 100"),
         "max_possible": round(sum(float(v) for v in w.values()), 1),
+        # Signals with a public or licensed source today. Company-level eu_ets
+        # is left out: it has no obtainable source (see ICPConfig.signal_weights).
         "max_reachable_today": round(
             sum(float(v) for k, v in w.items()
-                if k in ("sbti", "net_zero", "eu_ets", "cbam", "cdp",
-                         "ets_pressure")), 1),
+                if k in ("sbti", "net_zero", "cbam", "cdp", "ets_pressure")), 1),
         "contributions": contributions,
         "assumptions": [
             "Signals come from public or licensed sources, not from inference, "
