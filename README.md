@@ -1,5 +1,7 @@
 # Regulatory exposure scoring engine
 
+[![CI](https://github.com/ChistoOleg/regulatory-exposure-scoring/actions/workflows/ci.yml/badge.svg)](https://github.com/ChistoOleg/regulatory-exposure-scoring/actions/workflows/ci.yml)
+
 Two European companies with similar emissions can face very different carbon
 costs. Under the EU Emissions Trading System a company pays only for the
 emissions not covered by the allowances it receives for free, and free
